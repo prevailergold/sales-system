@@ -1,0 +1,344 @@
+/* ===============================
+   ROOT CONTAINER
+================================ */
+.user-activity-report {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #333;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.report-header h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.report-actions button {
+  margin-left: 10px;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-export {
+  background: #2196f3;
+  color: #fff;
+}
+
+.btn-print {
+  background: #4caf50;
+  color: #fff;
+}
+
+.btn-apply {
+  background: #3f51b5;
+  color: #fff;
+}
+
+.btn-reset {
+  background: #9e9e9e;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ===============================
+   TABS
+================================ */
+.tabs-navigation {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.tab-btn.active {
+  background: #1976d2;
+  color: #fff;
+}
+
+/* ===============================
+   FILTERS
+================================ */
+.filters-section {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.filter-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  align-items: end;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 7px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* ===============================
+   LOADING
+================================ */
+.loading {
+  text-align: center;
+  padding: 30px;
+  font-weight: 500;
+}
+
+/* ===============================
+   DISTRIBUTION
+================================ */
+.action-distribution {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.distribution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.action-item {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.action-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+.action-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.action-count {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ===============================
+   TABLES
+================================ */
+.data-table {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background: #f0f0f0;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+tr:hover {
+  background: #fafafa;
+}
+
+/* ===============================
+   USER INFO
+================================ */
+.user-info strong {
+  display: block;
+}
+
+.user-info small {
+  color: #777;
+}
+
+/* ===============================
+   BADGES
+================================ */
+.role-badge,
+.action-badge,
+.status-badge,
+.duration-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+  display: inline-block;
+}
+
+.role-badge.admin { background: #3f51b5; }
+.role-badge.superadmin { background: #9c27b0; }
+.role-badge.user { background: #607d8b; }
+
+.status-badge.active { background: #4caf50; }
+.status-badge.inactive { background: #9e9e9e; }
+
+.duration-badge.active {
+  background: #4caf50;
+}
+
+/* ===============================
+   DETAILS
+================================ */
+.btn-view-details {
+  background: #607d8b;
+  color: #fff;
+  font-size: 12px;
+}
+
+.no-details,
+.no-activity {
+  color: #999;
+  font-style: italic;
+}
+
+/* ===============================
+   PAGINATION
+================================ */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-prev,
+.btn-next {
+  background: #1976d2;
+  color: #fff;
+}
+
+.btn-prev:disabled,
+.btn-next:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.page-info,
+.total-info {
+  font-size: 13px;
+}
+
+/* ===============================
+   SESSION SUMMARY
+================================ */
+.sessions-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.summary-item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary-label {
+  font-size: 12px;
+  color: #777;
+}
+
+.summary-value {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ===============================
+   MISC
+================================ */
+.ip-address {
+  font-family: monospace;
+}
+
+.still-active {
+  color: #4caf50;
+  font-weight: 500;
+}
+
+/* ===============================
+   PRINT SUPPORT
+================================ */
+@media print {
+  .report-actions,
+  .tabs-navigation,
+  .filters-section,
+  .pagination {
+    display: none;
+  }
+
+  .user-activity-report {
+    background: #fff;
+  }
+}

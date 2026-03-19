@@ -1,0 +1,349 @@
+/* ===============================
+   ROOT CONTAINER
+================================ */
+.transactions-report {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #333;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.report-header h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.report-actions button {
+  margin-left: 10px;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-export {
+  background: #2196f3;
+  color: #fff;
+}
+
+.btn-print {
+  background: #4caf50;
+  color: #fff;
+}
+
+.btn-apply {
+  background: #3f51b5;
+  color: #fff;
+}
+
+.btn-reset {
+  background: #9e9e9e;
+  color: #fff;
+}
+
+.btn-view {
+  background: #607d8b;
+  color: #fff;
+  font-size: 13px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ===============================
+   FILTERS
+================================ */
+.filters-section {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.filter-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  align-items: end;
+  margin-bottom: 10px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 7px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* ===============================
+   LOADING
+================================ */
+.loading {
+  text-align: center;
+  padding: 30px;
+  font-weight: 500;
+}
+
+/* ===============================
+   SUMMARY CARDS
+================================ */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.summary-icon {
+  font-size: 30px;
+}
+
+.summary-content h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
+
+.summary-value {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* ===============================
+   PAYMENT DISTRIBUTION
+================================ */
+.payment-distribution {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.distribution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.distribution-item {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.distribution-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.distribution-bar {
+  height: 8px;
+  background: #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 6px;
+}
+
+.distribution-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #555;
+}
+
+/* ===============================
+   TABLES
+================================ */
+.data-table {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background: #f0f0f0;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+
+tr:hover {
+  background: #fafafa;
+}
+
+/* ===============================
+   TRANSACTION DETAILS
+================================ */
+.transaction-id {
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.amount {
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.profit {
+  font-weight: 600;
+  color: #388e3c;
+}
+
+/* ===============================
+   PAYMENT BADGES
+================================ */
+.payment-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.payment-badge.cash {
+  background: #4caf50;
+}
+
+.payment-badge.card {
+  background: #2196f3;
+}
+
+.payment-badge.mobile_money {
+  background: #ff9800;
+}
+
+.payment-badge.credit {
+  background: #9c27b0;
+}
+
+/* ===============================
+   PRODUCTS LIST
+================================ */
+.products-list {
+  font-size: 13px;
+}
+
+.product-item {
+  background: #eee;
+  padding: 3px 6px;
+  border-radius: 4px;
+  margin-bottom: 3px;
+}
+
+.more-items {
+  font-size: 12px;
+  color: #777;
+}
+
+/* ===============================
+   PAGINATION
+================================ */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-prev,
+.btn-next {
+  background: #1976d2;
+  color: #fff;
+}
+
+.btn-prev:disabled,
+.btn-next:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.page-info,
+.total-info {
+  font-size: 13px;
+}
+
+/* ===============================
+   PRINT SUPPORT
+================================ */
+@media print {
+  .report-actions,
+  .filters-section,
+  .pagination {
+    display: none;
+  }
+
+  .transactions-report {
+    background: #fff;
+  }
+}
