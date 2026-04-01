@@ -826,7 +826,7 @@ Last Purchase: ${
               className="btn-balance-check"
               onClick={handleCheckCustomerBalance}
             >
-              👤 Customer Balance
+              👤 Customer Ccurrent Balance
             </button>
           </div>
         </div>
